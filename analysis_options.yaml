@@ -1,0 +1,30 @@
+# This file configures the analyzer, which statically analyzes Dart code to
+# check for errors, warnings, and lints.
+#
+# The issues identified by the analyzer are surfaced in the UI of Dart-enabled
+# IDEs (https://dart.dev/tools#ides-and-editors). The analyzer can also be
+# invoked from the command line by running `flutter analyze`.
+
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+  errors:
+    # Required when combining Freezed with json_serializable annotations.
+    invalid_annotation_target: ignore
+
+linter:
+  rules:
+    always_use_package_imports: true
+    prefer_single_quotes: true
+    prefer_final_locals: true
+    avoid_redundant_argument_values: true
+    unawaited_futures: true
+
+# Additional information about this file can be found at
+# https://dart.dev/guides/language/analysis-options

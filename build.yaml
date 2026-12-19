@@ -1,0 +1,9 @@
+targets:
+  $default:
+    builders:
+      json_serializable:
+        options:
+          # API payloads use snake_case keys; Dart fields stay camelCase.
+          field_rename: snake
+          explicit_to_json: true
+          include_if_null: false
